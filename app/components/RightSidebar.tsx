@@ -195,13 +195,13 @@ export default function RightSidebar({ guestName, guest, project, events, wishes
 
   const formatEventTimeDisplay = (timeStr?: string | null, endTimeStr?: string | null) => {
     if (!timeStr || !timeStr.trim()) return "15:00";
-    let formatted = timeStr.trim().replace(/\./g, ":");
+    let formatted = timeStr.trim().replace(/(\d)\.(\d)/g, "$1:$2");
     if (formatted.includes("-")) {
       const parts = formatted.split("-").map((p) => p.trim());
       formatted = parts.join(" - ");
     }
     if (endTimeStr && endTimeStr.trim()) {
-      const endClean = endTimeStr.trim().replace(/\./g, ":");
+      const endClean = endTimeStr.trim().replace(/(\d)\.(\d)/g, "$1:$2");
       formatted = `${formatted} - ${endClean}`;
     }
     return formatted;
