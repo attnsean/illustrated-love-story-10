@@ -3,7 +3,7 @@
 
 @font-face {
   font-family: "Beauty Life";
-  src: url("/assets/template/font/BeautyLife.ttf") format("truetype"),
+  src: url("https://cdn.serastory.com/shared-assets/000c15849d6a-BeautyLife.ttf") format("truetype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/BeautyLife.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
@@ -12,7 +12,7 @@
 
 @font-face {
   font-family: "RT Brawford";
-  src: url("/assets/template/font/Brawford.otf") format("opentype"),
+  src: url("https://cdn.serastory.com/shared-assets/bfde69f0488f-Brawford.otf") format("opentype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/Brawford.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
@@ -21,7 +21,7 @@
 
 @font-face {
   font-family: "Brawford";
-  src: url("/assets/template/font/Brawford.otf") format("opentype"),
+  src: url("https://cdn.serastory.com/shared-assets/bfde69f0488f-Brawford.otf") format("opentype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/Brawford.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
@@ -30,7 +30,7 @@
 
 @font-face {
   font-family: "Erabura";
-  src: url("/assets/template/font/Erabura%20Regular.otf") format("opentype"),
+  src: url("https://cdn.serastory.com/shared-assets/b051e5cf1efb-Erabura-Regular.otf") format("opentype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/Erabura%20Regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
@@ -39,7 +39,7 @@
 
 @font-face {
   font-family: "Gaegu";
-  src: url("/assets/template/font/Gaegu-Light.ttf") format("truetype"),
+  src: url("https://cdn.serastory.com/shared-assets/689bd2c8eed6-Gaegu-Light.ttf") format("truetype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/Gaegu-Light.ttf") format("truetype");
   font-weight: 300;
   font-style: normal;
@@ -48,7 +48,7 @@
 
 @font-face {
   font-family: "Gaegu";
-  src: url("/assets/template/font/Gaegu-Regular.ttf") format("truetype"),
+  src: url("https://cdn.serastory.com/shared-assets/c23252338644-Gaegu-Regular.ttf") format("truetype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/Gaegu-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
@@ -57,7 +57,7 @@
 
 @font-face {
   font-family: "Gaegu";
-  src: url("/assets/template/font/Gaegu-Bold.ttf") format("truetype"),
+  src: url("https://cdn.serastory.com/shared-assets/7fe821a2cd2a-Gaegu-Bold.ttf") format("truetype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/Gaegu-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
@@ -66,7 +66,7 @@
 
 @font-face {
   font-family: "HankRnd";
-  src: url("/assets/template/font/HankRnd-Black.otf") format("opentype"),
+  src: url("https://cdn.serastory.com/shared-assets/7380cc4bb1f6-HankRnd-Black.otf") format("opentype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/HankRnd-Black.otf") format("opentype");
   font-weight: 900;
   font-style: normal;
@@ -75,7 +75,7 @@
 
 @font-face {
   font-family: "HankRnd Black";
-  src: url("/assets/template/font/HankRnd-Black.otf") format("opentype"),
+  src: url("https://cdn.serastory.com/shared-assets/7380cc4bb1f6-HankRnd-Black.otf") format("opentype"),
        url("https://cdn.serastory.com/undangan/templates/illustrated-love-story-10/font/HankRnd-Black.otf") format("opentype");
   font-weight: 900;
   font-style: normal;

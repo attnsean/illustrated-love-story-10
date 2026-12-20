@@ -63,6 +63,12 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: '/((?!api|dashboard|seed|_next).*)',
+        headers: [
+          { key: 'Vercel-CDN-Cache-Control', value: 'public, s-maxage=300, stale-while-revalidate=3600' },
+        ],
+      },
+      {
         source: '/og-image.jpg',
         destination: '/api/og',
       },

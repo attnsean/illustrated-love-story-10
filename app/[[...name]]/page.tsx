@@ -7,7 +7,7 @@ import { headers } from "next/headers";
 import { resolveProjectData, isDefaultStorageUrl } from "../../lib/resolveProject";
 import type { Metadata } from "next";
 
-export const revalidate = 0;
+export const revalidate = 300;
 
 type Props = {
   params: Promise<{ name?: string[] }>;

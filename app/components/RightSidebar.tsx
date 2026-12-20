@@ -542,7 +542,7 @@ export default function RightSidebar({ guestName, guest, project, events, wishes
       {/* Audio Element */}
       <audio 
         ref={audioRef} 
-        src={project?.music_url || "/audio/bgm.mp3"} 
+        src={project?.music_url || "https://cdn.serastory.com/shared-assets/348905d0dfaa-bgm.mp3"} 
         loop 
         preload="auto" 
         onPlay={() => setIsPlaying(true)}
